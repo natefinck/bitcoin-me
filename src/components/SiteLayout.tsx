@@ -1,14 +1,23 @@
-import type { ReactNode } from 'react'
+import { useEffect, type ReactNode } from 'react'
 
 export function SiteLayout({ children }: { children: ReactNode }) {
+  useEffect(() => {
+    const sectionId = window.location.hash.slice(1)
+    if (sectionId) document.getElementById(sectionId)?.scrollIntoView()
+  }, [])
+
   return (
     <>
       <header className="site-header">
         <div className="container header-inner">
-          <div className="brand">
+          <a className="brand" href="/" aria-label="Bitcoin home">
             <img src="/favicon.svg" width="34" height="34" alt="" />
             <span>Bitcoin</span>
-          </div>
+          </a>
+          <nav className="site-nav" aria-label="Main">
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+          </nav>
         </div>
       </header>
       <main>{children}</main>

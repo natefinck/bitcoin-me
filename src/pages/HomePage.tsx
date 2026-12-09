@@ -42,8 +42,8 @@ export function HomePage() {
           <h1 id="home-title">Bitcoin, made <em>approachable.</em></h1>
           <p className="hero-description">
             This site is an educational resource for anyone curious about Bitcoin, self-custody and
-            home mining. I’m Nate, a Nebraska-based software engineer and Bitcoin technology
-            consultant. I offer personalized assistance throughout Nebraska and remotely.
+            home mining. I’m Nate, a software engineer and Bitcoin technology consultant.
+            I offer personalized education and technical assistance.
           </p>
         </div>
         <div className="hero-visual">
@@ -59,7 +59,7 @@ export function HomePage() {
         </div>
       </section>
 
-      <section className="section section--border" aria-labelledby="services-title">
+      <section id="services" className="section section--border" aria-labelledby="services-title">
         <div className="container">
           <h2 id="services-title">How I can help</h2>
           <ul className="service-grid">
@@ -72,7 +72,7 @@ export function HomePage() {
         </div>
       </section>
 
-      <section className="section section--surface" aria-labelledby="contact-title">
+      <section id="contact" className="section section--surface" aria-labelledby="contact-title">
         <div className="container contact-panel">
           <div>
             <h2 id="contact-title">Get in touch</h2>
