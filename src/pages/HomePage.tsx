@@ -38,12 +38,10 @@ export function HomePage() {
     <>
       <section className="container hero" aria-labelledby="home-title">
         <div>
-          <p className="eyebrow">Bitcoin education and consulting</p>
+          <p className="eyebrow">Bitcoin education and consulting in Nebraska</p>
           <h1 id="home-title">Bitcoin, made <em>approachable.</em></h1>
           <p className="hero-description">
-            This site is an educational resource for anyone curious about Bitcoin, self-custody and
-            home mining. I’m Nate, a software engineer and Bitcoin technology consultant.
-            I offer personalized education and technical assistance.
+            I’m Nate, a Nebraska-based software engineer and Bitcoin technology consultant. With over eight years of experience in the Bitcoin space, I help people get started, navigate self-custody, and set up home mining solutions. I offer personalized consulting and hands-on technical assistance both locally in Nebraska and remotely.
           </p>
         </div>
         <div className="hero-visual">
